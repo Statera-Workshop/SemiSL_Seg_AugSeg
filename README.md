@@ -20,6 +20,7 @@
 - Verdict: **fail** - not above the supervised-only reference
 - val mIoU (19 classes): **0.2795** (reference: 0.3094)
 - Training loss, first 10 % -> last 10 % of steps: 0.94006 -> 0.23147
+- Re-check with 10x training steps: **pass** - val mIoU (19 classes) = 0.325 (reference 0.2985)
 - Our setup is a small, simplified benchmark with a fixed budget and no tuning (see the docstring of the
   script in `code/`), so the cause may be our simplification rather than the method.
 
